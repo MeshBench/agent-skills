@@ -69,7 +69,7 @@ it wrong, and that is only possible while it sits beside the code.
 `meshbench-driving` is this repository's name for the skill MeshBench calls
 `meshcoresim`; the content is the same file.
 
-Published from MeshBench commit `9f7487e464325f5a90c1590888e855ff78c2b6de`. Compare it against
+Published from MeshBench commit `a761acaa84a56ed35035fc4155ea20584b9227d6`. Compare it against
 [the canonical skills](https://github.com/MeshBench/meshbench/tree/main/.claude/skills)
 if you want to know whether your copy is current.
 

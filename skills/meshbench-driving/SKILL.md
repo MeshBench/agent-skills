@@ -596,7 +596,7 @@ residual in the *other* direction is the interesting one, to be investigated
 rather than smoothed.
 
 <!--
-Published from MeshBench 9f7487e464325f5a90c1590888e855ff78c2b6de by tools/skillmirror.
+Published from MeshBench a761acaa84a56ed35035fc4155ea20584b9227d6 by tools/skillmirror.
 
 The source of truth is .claude/skills/meshcoresim/SKILL.md in
 https://github.com/MeshBench/meshbench, where a skill is corrected in the same
