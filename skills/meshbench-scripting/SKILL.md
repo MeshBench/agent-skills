@@ -209,18 +209,20 @@ Use `ask()`, not `send()` then `read()`: a node reads its serial input on its
 next loop and its loop only runs when the engine steps, so reading straight
 after sending reads the moment *before* the command went out.
 
-## Roles: two vocabularies, and only one works
+## Roles: two vocabularies, one meaning
 
 Verbs are keyed on the **application name**, as MeshCore names its example
 directory: `simple_repeater`, `companion_radio`, `simple_room_server` (plus
 `_usb` / `_ble` for board images). Use the `Role` enum.
 
 The published catalogue spells some of the same things differently:
-`repeater`, `room-server`. Those belong to release assets. Pin a build under
-one and it is installed, visible, and never run by anything.
+`repeater`, `room-server`, `companion`. Every verb that takes a role turns
+those into the application name on the way in, and so does the cache's
+listing, so a pin or an import made with one lands on the same build. What
+the verb answers with is the application name, whichever was sent.
 
-`Firmware.Download`'s role is the *asset* name and is deliberately a plain
-string. Everything else takes `Role`.
+`Firmware.Download`'s role is a plain string, because either spelling is
+taken there. Everything else takes `Role`.
 
 ## Enums, not strings
 
@@ -297,7 +299,7 @@ claims.
   able to run a board.
 
 <!--
-Published from MeshBench be89912e99c8fbba3b8db007dc26b1585783b79a by tools/skillmirror.
+Published from MeshBench 759c42c5e41e0a4f937aec79e2e60d6911c38e53 by tools/skillmirror.
 
 The source of truth is .claude/skills/meshbench-scripting/SKILL.md in
 https://github.com/MeshBench/meshbench, where a skill is corrected in the same
