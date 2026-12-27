@@ -22,6 +22,19 @@ and CI runs it with `--check`; ask `session.verbs` at runtime, or cite the
 generator. Several numbers typed by hand have already gone stale, and a number
 nothing checks is worse than no number.
 
+## Ask which window, and open one by default
+
+Before starting a session for somebody, ask unless they have said: *"Shall I open
+the MeshBench window so you can watch, or run it with no window (headless)? I'd
+open the window."* Headless is for when they ask for it in words, and for a test
+or CI job written to be headless. With no display, say so and ask.
+
+For the window, start `meshbench3 -fixture ""` as a process of its own and use
+`Workbench.attach()` (`Attach`, `Workbench.attach` in Go and Node). The clients'
+`launch()` opens `meshbench workbench`, the older window without the Breadboard,
+and closes it when the script ends. `headless()` is the one with no window. The
+Breadboard is reached through `breadboard.do`: see `meshbench-breadboard`.
+
 ## The one rule, in two shapes
 
 **A parameter the workbench cannot understand is now refused. Everything else it
@@ -299,7 +312,7 @@ claims.
   able to run a board.
 
 <!--
-Published from MeshBench 759c42c5e41e0a4f937aec79e2e60d6911c38e53 by tools/skillmirror.
+Published from MeshBench 79dd013df19c4b67be4ad282878870d0d35f08bf by tools/skillmirror.
 
 The source of truth is .claude/skills/meshbench-scripting/SKILL.md in
 https://github.com/MeshBench/meshbench, where a skill is corrected in the same

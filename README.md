@@ -10,9 +10,10 @@ published, because the only place that work happens is a checkout of
 | skill | when it loads |
 |---|---|
 | `meshbench-driving` | driving the simulator to answer an RF or mesh question: coverage, why a packet missed, site selection, a firmware A/B |
+| `meshbench-breadboard` | a small bench in the MeshBench 3 window: a few nodes and links, a real board such as a T-Deck, a virtual phone |
 | `meshbench-scripting` | writing or debugging a script that opens a session, brings a mesh up and waits for it: an example, a CI check, a soak driver |
 
-Both encode what silent failures taught, which is the part a fresh reading of
+They encode what silent failures taught, which is the part a fresh reading of
 the verb list will not give you.
 
 ## Installing
@@ -28,8 +29,8 @@ Code can install and update it for you:
 ```
 
 Plugin skills are namespaced by the plugin, so once it is installed they are
-called `meshbench:meshbench-driving` and `meshbench:meshbench-scripting`,
-not by the bare directory names. Claude loads either on its own when a task
+called `meshbench:meshbench-driving`, `meshbench:meshbench-breadboard` and
+`meshbench:meshbench-scripting`, not by the bare directory names. Claude loads each on its own when a task
 matches its description; the namespaced form is what you type to ask for one
 directly.
 
@@ -69,7 +70,7 @@ it wrong, and that is only possible while it sits beside the code.
 `meshbench-driving` is this repository's name for the skill MeshBench calls
 `meshcoresim`; the content is the same file.
 
-Published from MeshBench commit `759c42c5e41e0a4f937aec79e2e60d6911c38e53`. Compare it against
+Published from MeshBench commit `79dd013df19c4b67be4ad282878870d0d35f08bf`. Compare it against
 [the canonical skills](https://github.com/MeshBench/meshbench/tree/main/.claude/skills)
 if you want to know whether your copy is current.
 
