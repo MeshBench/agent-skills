@@ -312,7 +312,7 @@ claims.
   able to run a board.
 
 <!--
-Published from MeshBench 79dd013df19c4b67be4ad282878870d0d35f08bf by tools/skillmirror.
+Published from MeshBench cfd931633364f01552c6de860f8870bbe3b262a8 by tools/skillmirror.
 
 The source of truth is .claude/skills/meshbench-scripting/SKILL.md in
 https://github.com/MeshBench/meshbench, where a skill is corrected in the same
