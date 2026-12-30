@@ -54,9 +54,9 @@ wb = Workbench.attach()      # does not own the window, so it outlives the scrip
 ```
 
 `-fixture ""` matters: without it the window opens a shipped example network
-over whatever they expected. **Do not use the client's `launch()` for this.** It runs
-`meshbench workbench`, the older window, which has no Breadboard, and it owns the
-process, so the window vanishes when your script ends.
+over whatever they expected. **Do not use the client's `launch()` for this.** It
+opens the same window but owns the process, so the window vanishes when your
+script ends.
 
 **No `meshbench3` on the machine means MeshBench 0.x**, which has no Breadboard.
 Say that and point at <https://meshbench.github.io/>; do not imitate a bench in
@@ -192,7 +192,7 @@ A bench has no terrain and no weather, and its links are as strong as you said.
 A message arriving here says the firmware works, not that a hillside link does.
 
 <!--
-Published from MeshBench cfd931633364f01552c6de860f8870bbe3b262a8 by tools/skillmirror.
+Published from MeshBench c52f745093c6f93d613ae846b5076cfadb73d06e by tools/skillmirror.
 
 The source of truth is .claude/skills/meshbench-breadboard/SKILL.md in
 https://github.com/MeshBench/meshbench, where a skill is corrected in the same
